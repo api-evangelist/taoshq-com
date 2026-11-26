@@ -1,4 +1,4 @@
-# taoshq-com
+# TAOS
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,121 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-taoshq-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://taoshq.com/
+TAOS (Talent Augmentation OS) provides an AI‑driven platform that helps knowledge workers improve their skills and productivity. By connecting to large language models, TAOS offers coaching, augmentation, and protection layers that guide users through tasks, preserve skill development, and prevent over‑reliance on AI. The service includes a hosted web app, local install options, and an MCP endpoint, all designed to integrate with existing workflows while maintaining data privacy and compliance.
+
+**Areas:** AI · Talent Augmentation · Productivity · Knowledge Workers · Platform
+
+## TAOS on APIs.io
+
+Everything profiled for TAOS is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/taoshq-com/](https://apis.io/providers/taoshq-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Talent Augmentation OS API](https://apis.io/apis/taoshq-com/talent-augmentation-os-api/) — Personalised AI augmentation platform API
+- [Talent Augmentation OS Api API](https://apis.io/apis/taoshq-com/talent-augmentation-os-api-api/) — Personalised AI augmentation: hosted edition
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (3)
+
+The data models the API reads and writes.
+
+- [Body_email_start_auth_email_start_post](https://apis.io/schemas/taoshq-com/taoshq-com-body-email-start-auth-email-start-post/)
+- [Body_email_verify_auth_email_verify_post](https://apis.io/schemas/taoshq-com/taoshq-com-body-email-verify-auth-email-verify-post/)
+- [Body_reviewer_sign_in_auth_reviewer_post](https://apis.io/schemas/taoshq-com/taoshq-com-body-reviewer-sign-in-auth-reviewer-post/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Taoshq Com Context](https://apis.io/jsonld/taoshq-com/taoshq-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [TAOS API Rules](https://apis.io/rules/taoshq-com/taoshq-com-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [TAOS Domain Security](https://apis.io/security/taoshq-com/taoshq-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [TAOS Plans Pricing](https://apis.io/plans/taoshq-com/taoshq-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://taoshq.com/)
+- [Documentation](https://taoshq.com/learn)
+- [Pricing](https://taoshq.com/pricing)
+- [Support](https://taoshq.com/contact)
+- [Terms of service](https://taoshq.com/terms)
+- [Privacy policy](https://taoshq.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 46.0** — developing · rubric 0.29.0 · scored 2026-11-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 64.3 |
+| Contract quality | 60.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 14.3 |
+| Access clarity | 59.1 |
+
+**Agent readiness 37.5** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+
+**Regulatory alignment 17.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/taoshq-com/](https://apis.io/providers/taoshq-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for TAOS: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/taoshq-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
